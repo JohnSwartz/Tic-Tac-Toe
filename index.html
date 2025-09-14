@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Tic-Tac-Toe</h1>
+
+  <!-- Game Board: 3x3 Grid -->
+  <div id="board" class="board">
+    <!-- Each cell has a data attribute so we can target it easily in JS -->
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+  </div>
+
+  <!-- Area to show result messages -->
+  <div id="message" class="message"></div>
+
+  <!-- Restart Button -->
+  <button id="restartBtn">Restart Game</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
